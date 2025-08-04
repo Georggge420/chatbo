@@ -1,0 +1,9 @@
+2025-07-15T19:35:55.330Z - Error: bienvenida_inicial a 5215551234567 - Request failed with status code 400
+2025-07-15T19:39:57.643Z - Error: usuario_existente a 5215551234567 - Request failed with status code 400
+2025-07-15T19:40:22.543Z - Error: usuario_existente a 5215551234567 - Request failed with status code 400
+2025-08-04T17:34:26.752Z - Error: usuario_existente a 5215551234567 - Request failed with status code 400
+2025-08-04T18:12:36.093Z - Error: usuario_existente a 5215551234567 - Request failed with status code 400
+2025-08-04T18:13:04.249Z - Error: usuario_existente a 5215551234567 - Request failed with status code 400
+2025-08-04T18:14:00.054Z - Error: usuario_existente a 5215551234567 - Request failed with status code 400
+2025-08-04T18:21:44.434Z - Error: usuario_existente a 5215551234567 - Request failed with status code 400
+2025-08-04T18:24:32.315Z - Error: no_entendido a 5215551234567 - Request failed with status code 400

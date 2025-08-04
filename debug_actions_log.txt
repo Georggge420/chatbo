@@ -1,0 +1,11 @@
+2025-07-15T19:35:54.426Z - Usuario: 5215551234567, Estado: inicial, Acción: saludo, Texto: hola, Botón: 
+2025-07-15T19:39:57.280Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-07-15T19:40:22.031Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-08-04T17:34:25.662Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-08-04T18:12:35.752Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-08-04T18:13:03.803Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-08-04T18:13:59.657Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-08-04T18:21:44.055Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-08-04T18:22:05.008Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
+2025-08-04T18:24:31.937Z - Usuario: 5215551234567, Estado: inicial, Acción: , Texto: 555-0001, Botón: 
+2025-08-04T18:29:23.760Z - Usuario: 5215551234567, Estado: inicial, Acción: boton_si_tengo_cuenta, Texto: , Botón: SI_TENGO_CUENTA
